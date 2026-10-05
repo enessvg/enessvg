@@ -56,8 +56,8 @@
 
 ## Open Source Projects
 
-- 📦 **[laravel-telegram-deployer](https://github.com/enessvg/laravel-telegram-deployer)** — Deploy your Laravel apps via Telegram bot
 - 📦 **[laravel-paynet](https://github.com/enessvg/laravel-paynet)** — Paynet payment gateway integration for Laravel
+- 📦 **[laravel-telegram-deployer](https://github.com/enessvg/laravel-telegram-deployer)** — Deploy your Laravel apps via Telegram bot
 - 🧩 **[json-formatter](https://github.com/enessvg/json-formatter)** — Enhanced fork of an open-source browser extension for formatting and viewing JSON
 
 ---
