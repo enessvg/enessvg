@@ -51,6 +51,7 @@
 - 📝 **[Blog](https://blog.enessvg.tech)** — Personal blog where I share development notes, experiments and learnings
 - 🤖 **AI Chat App** — ChatGPT-like application built with Laravel, using API-based LLM integration
 - 🛠️ Small tools and experiments around automation, media processing and productivity
+- [Yardımcı](https://github.com/enessvg/smart-markdown-paste)
 
 ---
 
